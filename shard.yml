@@ -1,0 +1,10 @@
+name: ara4950
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Metalwork & Hardware Planner — Local metalwork & hardware planner with goals, tasks, deadlines and on-device reminders (ARA 4950, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4950:
+    main: src/main.cr
